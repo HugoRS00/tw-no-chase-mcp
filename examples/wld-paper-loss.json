@@ -1,0 +1,12 @@
+{
+  "id": "2026-05-29-wld-paper-long-loss",
+  "symbol": "WLD",
+  "direction": "BUY",
+  "entry": 0.3679748,
+  "stop": 0.348,
+  "target": 0.413,
+  "confidence": 15,
+  "result": "-6.53% paper",
+  "lesson": "A planned loss is still cleaner than moving the stop after entry.",
+  "source": "TradingWizard proof-loop receipt, paper execution"
+}

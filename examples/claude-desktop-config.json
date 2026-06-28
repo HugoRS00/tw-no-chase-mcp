@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tw-no-chase": {
+      "command": "npx",
+      "args": ["-y", "github:HugoRS00/tw-no-chase-mcp"]
+    }
+  }
+}

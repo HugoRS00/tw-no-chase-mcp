@@ -1,0 +1,19 @@
+# TradingWizard No-Chase MCP
+
+URL: https://github.com/HugoRS00/tw-no-chase-mcp
+
+Summary: A free MCP server that helps traders define entry, stop, target, confidence, thesis, invalidation, and risk/reward before entry. It includes real TradingWizard proof-loop examples with paper wins and losses labeled.
+
+Use cases:
+- Run a pre-trade plan gate inside Claude, Cursor, and other MCP clients.
+- Pull paper proof receipts with both wins and losses.
+- Generate a TradingWizard first-analysis link for a symbol.
+- Produce a pasteable no-chase prompt for AI chats and trading journals.
+
+Trader outcome: more clean setups, less profit leakage.
+
+Safety:
+- Educational only.
+- Not financial advice.
+- No guaranteed profit claims.
+- Paper results are labeled as paper.

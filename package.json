@@ -1,0 +1,23 @@
+{
+  "name": "tw-no-chase-mcp",
+  "version": "0.1.0",
+  "description": "A tiny MCP server that forces a trade plan before entry.",
+  "type": "module",
+  "bin": {
+    "tw-no-chase-mcp": "./server.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "trading",
+    "risk-management",
+    "tradingwizard",
+    "trade-plan"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

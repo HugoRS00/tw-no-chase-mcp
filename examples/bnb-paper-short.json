@@ -1,0 +1,12 @@
+{
+  "id": "2026-06-26-bnb-paper-short",
+  "symbol": "BNB",
+  "direction": "SELL",
+  "entry": 655.2963,
+  "stop": 663,
+  "target": 635,
+  "confidence": 78,
+  "result": "+1.19% paper",
+  "lesson": "Green is not the proof. Invalidation before entry is.",
+  "source": "TradingWizard proof-loop receipt, paper execution"
+}
